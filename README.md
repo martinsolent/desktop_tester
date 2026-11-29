@@ -89,3 +89,7 @@ The sample test is set to "download" so it works without a sheet.
 - Results that are saved to the sheet can't be checked from the tester's side (Google doesn't allow it), so testers are always offered a "Download a copy" button as a backup.
 - Prototypes that use `localStorage` (like the sample basket) keep their data between testers on the same computer. If you're running a lab session, clear it between testers or add a reset button.
 - Anyone with the Apps Script URL could send rows to your sheet. Keep the URL to your class and make a fresh sheet for each study.
+
+## Licence
+
+MIT licensed, © 2026 Martin Reid. See [LICENSE](LICENSE). You're welcome to reuse and adapt it, as long as you keep the copyright and licence notice.
